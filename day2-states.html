@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day2 States</title>
+     <link href="/src/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- body -->
+
+        <!-- kotak -->
+         <div class="bg-black hover:bg-blue-500 text-white p-4">
+            Ini background hitam bila hover background biru
+        </div>
+        <!-- endkotak -->
+
+        <!-- flex body -->
+        <div class="inline-flex gap-2.5">
+        <!-- button -->
+                <div class="mt-4">
+                    <button class="btn-main">
+                        Primary
+                    </button>
+                </div>
+                <!-- endbutton -->
+
+                <!-- button2 -->
+                <div class="mt-4">
+                    <button class="btn-disabled" disabled>
+                        Submit
+                    </button>
+                </div>
+                <!-- endbutton2 -->
+
+                <!-- button3 -->
+                <div class="mt-4">
+                    <button class="btn-focus">
+                        Focus
+                    </button>
+                </div>
+                <!-- endbutton3 -->
+
+                <!-- button4 -->
+                <div class="mt-4">
+                    <button class="btn-primary">
+                        Button test class
+                    </button>
+                </div>
+                <!-- endbutton4 -->
+
+                <!-- svg -->
+                <div class="m-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-35 bg-blue-200 rounded-full p-3">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 9.75a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 0 1 .778-.332 48.294 48.294 0 0 0 5.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" />
+                    </svg>
+                </div>
+                <!-- end svg -->
+
+                <!-- Button with Icon -->
+                <button class="rounded-md bg-blue-300 m-4 px-2 py-2 inline-flex hover:bg-blue-900 hover:text-amber-100 gap-1.5 items-center">
+                    Notifications
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-15 border border-black">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0M3.124 7.5A8.969 8.969 0 0 1 5.292 3m13.416 0a8.969 8.969 0 0 1 2.168 4.5" />
+                    </svg>
+                </button>
+                <!-- END Button with Icon -->
+        </div>
+        <!--END flex body -->
+
+        <!-- New Body -->
+        <div>
+         <button class="bg-red-200 inline-flex">Button 1
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+            </svg>
+         </button>
+         <button class="bg-red-300">Button 2</button>
+        </div>
+         <div class="bg-black">
+            LOL
+         </div>
+        <!-- END New Body -->
+
+        <!-- New Box -->
+         <div class="bg-gray-400 size-35 mx-auto mt-4 rounded-full relative">
+            <div class="bg-red-500 text-red-50 rounded-full size-10 absolute -right-2 -top-3 p-2">
+                99+
+            </div>
+            <div class="bg-red-500 text-red-50 rounded-full size-10 absolute -left-2 -top-3 p-2">
+                99+
+            </div>
+            <div class="bg-red-500 text-red-50 rounded-full size-10 absolute -left-2 -bottom-3 p-2">
+                99+
+            </div>
+            <div class="bg-red-500 text-red-50 rounded-full size-10 absolute -right-2 -bottom-3 p-2">
+                99+
+            </div>
+         </div>
+        <!-- END New Box -->
+
+        <!-- Notification Block -->
+         <div class="bg-gray-400 size-35 mx-auto my-auto mt-4 rounded-full hover:bg-gray-700 relative">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-25 mx-auto absolute right-5 top-5 text-amber-50">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0M3.124 7.5A8.969 8.969 0 0 1 5.292 3m13.416 0a8.969 8.969 0 0 1 2.168 4.5" />
+            </svg>
+            <div class="bg-red-500 rounded-full size-10 absolute -right-1 text-amber-50 p-2">
+                99+
+            </div>
+         </div>
+        <!-- END Notification Block -->
+
+        <!-- Chatbox -->
+         <div class="w-56 h-96 bg-blue-500 rounded-xl fixed right-3 bottom-0">
+            <div class="bg-white border border-black rounded-xl absolute right-0.5 top-0.5 px-20 ">
+                Chatbox
+                <div class="bg-zinc-50 h-89 w-53 absolute right-0.5 top-7">
+                    <div class="bg-zinc-200 rounded-xl absolute bottom-2 right-0.5 w-52 size-9">
+                        
+                      Start chatting here.....
+     
+                    </div>
+                </div>
+            </div>    
+        </div>
+        <!-- ENDChatbox -->
+
+    <!-- endbody -->
+  </body>
+</html>

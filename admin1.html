@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>learntailwind</title>
+     <link href="/src/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- header --> 
+     <div class="bg-yellow-500 text-xl font-semibold pl-4 py-4 rounded-t-xl">
+        Header
+     </div>
+    <!-- end header -->
+    <!-- kotak -->
+    <div class="bg-yellow-500 flex min-h-screen">
+        <div class="bg-blue-500 px-5 w-96 pl-4 py-4 text-2xl">
+            Sidebar
+            <div class="bg-red-300 animate-bounce my-4 text-center rounded-xl">
+              Info
+            </div>
+            <div class="bg-amber-100 py-50 text-center rounded-xl shadow-red-500">
+              Hello
+            </div>
+        </div>
+        <!-- content area -->
+        <div class="bg-pink-500 flex-1  pl-2 py-2 ">
+          <div class="text-4xl font-bold">
+            Content Area  
+          </div>
+
+            <!-- card1 -->
+            <div class="bg-white opacity-55 rounded-xl text-xl font-semibold align-middle pl-2 py-2 mt-10 mr-2 mb-4 shadow-inner hover:opacity-100">
+                Card 1
+            </div>
+            <!-- end card1 -->
+            <!-- card2 -->
+            <div class="bg-white opacity-55 rounded-xl text-xl font-semibold align-middle pl-2 py-2 my-2 mr-2 shadow-2xl hover:opacity-100">
+                Card 2
+            </div>
+            <!-- end card2 -->  
+            <!-- button1 -->
+             <div class="bg-yellow-100 px-10 py-10 mt-5 mx-4 flex border border-yellow-600 rounded-xl">
+                 <button type="button" class="bg-blue-400 px-4 py-4 mx-2 rounded-xl text-xl">Primary</button>
+                 <button type="button" class="bg-yellow-400 px-4 py-4 mx-2 rounded-xl text-xl">Secondary</button>
+                 <button type="button" class="bg-green-400 px-4 py-4 mx-2 rounded-xl text-xl">Success</button>
+                 <button type="button" class="bg-red-400 px-4 py-4 mx-2 rounded-xl text-xl">Danger</button>
+                 <button type="button" class="bg-yellow-400 px-4 py-4 mx-2 rounded-xl text-xl">Warning</button>
+                 <button type="button" class="bg-indigo-400 px-4 py-4 mx-2 rounded-xl text-xl">Info</button>
+                 <button type="button" class="bg-white px-4 py-4 mx-2 rounded-xl text-xl">Light</button>
+             </div>
+            <!-- end button1 -->
+            <!-- sample alerts -->
+             <div class=" card bg-pink-200 px-6 py-6 mt-5 mx-4  border border-blue-600 rounded-xl">
+              ALERTS
+                 <div class="bg-green-500 text-yellow-200 px-100 py-4 mx-2 rounded-xl text-xs my-4">
+                     This is an alert
+                 </div>
+                 <div class="bg-red-500 text-yellow-300 px-100 py-4 mx-2 rounded-xl text-xs my-4">
+                     This is a warning
+                 </div>
+             </div>
+            <!-- end sample alerts -->
+              <!-- gambar -->
+               <div>
+                <img class="rounded-t-xl mt-3 mx-4 w-72" src="https://placehold.co/300x300" alt="">
+                  <div class="bg-white rounded-b-xl text-xl font-bold font-serif text-left mx-4 mb-3 w-72 pt-4 px-4 pb-3">
+                      Card Title 
+                      <div class="font-medium font-serif pt-2 pb-2">
+                        Some quick example text to build on the card title and make up the bulk of the card's content.
+                      </div>
+                      <button class="bg-blue-500 text-white rounded-xl font-medium font-serif w-25 py-2" >
+                        Read Me 
+                      </button>
+                  </div>      
+               </div>           
+              <!-- end gambar -->
+        </div>
+    </div>
+    <!-- kotak -->
+
+  </body>
+</html>

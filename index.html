@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>learntailwind</title>
+     <link href="/src/style.css" rel="stylesheet">
+  </head>
+  <body>
+
+    <!-- kotak1 -->
+     <div class="py-2 px-3">
+        <div class="bg-yellow-200 border border-red-500 text-blue-800 rounded-xl py-5 px-4">
+          Ini Kotak Satu Warna Kuning Border Merah Tulisan Biru
+          <!-- kotak2 -->
+           <div class="bg-pink-400 border border-indigo-600 hover:text-amber-200 underline-offset-2 text-indigo-600 text-2xl font-extralight font-mono py-2 px-2 rounded-xl ">
+            Ini kotak2, nested dalam kotak 1, tulisan besar, font bold, underline, warna pink, tulisan hijau
+            </div>
+          <!-- tutup kotak2 -->
+        </div>   
+
+    <!-- Kotak2 -->
+     <div class="py-2 px-3">
+      <div class="py-2 px-3">
+        <button class="bg-red-700 border animate-bounce border-yellow-500 hover:bg-blue-600 hover:text-green-500 py-3 px-2 rounded-2xl">
+          Click Me
+        </button>
+      </div>
+     </div>
+    <!-- tutup kotak2 -->
+
+    <!-- kotak3 -->
+     <div class="pr-96 pl-96 animate-pulse">
+     <div class="bg-yellow-600 text-3xl pt-10 pb-10 pl-35">
+      Ini kotak kuning, dgn padding besar
+     </div>
+     </div>
+     <!-- ttutup kotak 3 -->
+
+     </div>
+    <!-- tutup kotak1 -->
+
+    <!-- kotak 4 -->
+     <div class="flex">
+      <div class="bg-pink-400 mt-10 ml-5 mr-5 pl-2 pr-2  hover:bg-blue-600 hover:mask-radial-to-stone-400">
+      Kotak pink, jarak dari atas : 40px, dari kiri : 20px, kanan: 40px, bawah: 30px 
+     </div>
+     <div class="bg-blue-400 mt-10 ml-5 mr-5 pl-2 pr-2 hover:bg-green-600">
+      Kotak pink, jarak dari atas : 10px, dari kiri : 20px, kanan: 40px, bawah: 30px 
+     </div>   
+     </div>
+     
+     <div class="flex">
+    <div class="bg-red-400 mt-1 ml-5 mr-5 pl-2 pr-2 hover:text-yellow-600">
+      Kotak pink, jarak dari atas : 10px, dari kiri : 20px, kanan: 40px, bawah: 30px 
+     </div>
+     <div class="bg-yellow-400 mt-1 ml-5 mr-5 pl-2 pr-2 hover:text-red-600">
+      Kotak pink, jarak dari atas : 10px, dari kiri : 20px, kanan: 40px, bawah: 30px 
+     </div>
+     </div>
+     
+    <!-- end kotak4 -->
+
+    <!-- kotak5 -->
+     <div class="bg-yellow-500 flex min-h-screen h-screen">
+      <!-- kotak6 kiri -->
+        <div class="bg-blue-500 w-96">
+          Kotak Kiri
+        </div>
+      <!-- end kotak6 -->
+
+      <!-- kotak7 -->
+        <div class="bg-pink-500 w-96 flex-1">
+          Kotak kanan
+        </div>
+      <!-- end kotak7 kanan -->
+     </div>
+    <!-- tutup kotak5 -->
+
+  </body>
+</html>

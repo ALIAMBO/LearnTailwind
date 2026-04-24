@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/typography";
+
+@theme {
+    /* ... */
+}
+
+.btn-main {
+    @apply bg-blue-600 hover:bg-red-800 text-white px-4 py-2 text-lg hover:text-2xl rounded-xl ml-2;
+}
+
+.btn-primary {
+    @apply bg-blue-600 ring-amber-800 text-white px-4 py-2 text-lg rounded-xl hover:bg-blue-800 ml-2 focus:bg-yellow-500 focus:ring-4;
+}
+
+.btn-disabled {
+    @apply bg-green-600 text-white px-4 py-2 text-lg rounded-xl hover:bg-gray-800 ml-2 disabled:opacity-20 disabled:cursor-not-allowed;
+}
+
+.btn-focus {
+   @apply bg-blue-600 ring-amber-800 text-white px-4 py-2 text-lg rounded-xl hover:bg-blue-800 ml-2 focus:bg-red-500 focus:ring-4;
+}

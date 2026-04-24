@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>learntailwind</title>
+     <link href="/src/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <div class="bg-blue-200 min-h-screen">
+<!-- header -->
+        <header class="bg-white shadow-lg ">
+            <div class=" py-4 flex justify-between max-w-7xl mx-auto px-2">
+
+                 <!-- kotak search -->
+                  <div class="bg-gray-300 rounded-2xl px-15 my-1 text-gray-500 flex items-center text-xs">
+                    Search Facebook                  
+                  </div>
+                 <!--end kotak search -->
+
+                <!-- kotak logo -->
+                 <div class="bg-blue-400 rounded-full border-gray-700 shadow-md animate-bounce">
+                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A" 
+                    class="rounded-full size-10 border-gray-700 shadow-lg" alt="">
+                 </div>
+                <!-- end kotak logo -->
+
+                  <!-- kotak right navigation -->
+                   <div class="space-x-4 flex items-center">
+                        <a href="" class="hover:underline">Home</a>
+                        <a href="" class="hover:underline">About</a>
+                        <a href="" class="hover:underline">Contact</a>
+                        
+                        <!-- Messanger button -->
+                        <button class="bg-gray-200 hover:bg-gray-400 rounded-full p-2 relative">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a5.969 5.969 0 0 1-.474-.065 4.48 4.48 0 0 0 .978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z" />
+                            </svg>
+                                <!-- indicator -->
+                                <div class="bg-red-400 size-4 rounded-full absolute -top-1 -right-1 text-white text-xs justify-center">
+                                    99+
+                                <div class="bg-red-400 size-4 rounded-full absolute top-0 right-0 text-white text-xs justify-center animate-ping">   
+                                <div class="bg-red-400 size-4 rounded-full absolute top-0 right-0 text-white text-xs justify-center animate-ping">   
+                                <div class="bg-red-400 size-4 rounded-full absolute top-0 right-0 text-white text-xs justify-center animate-ping">   
+                                
+                                </div>
+                                </div>
+                                </div>
+                                </div>
+                            <!-- ENDindicator -->
+                        </button>
+                        <!-- Messanger button -->
+
+                      <!-- notification button -->
+                      <div class="relative">
+                          <button class="bg-gray-200 hover:bg-gray-400 rounded-full p-2 relative">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" />
+                            </svg>
+
+                                <!-- indicator -->
+                                <div class="bg-red-400 size-4 rounded-full absolute -top-1 -right-1 text-white text-xs justify-center animate-bounce">
+                                    7
+                                </div>
+                                <!-- ENDindicator -->
+
+                          </button>
+                        
+                                <!-- Notification Panel -->
+                                <div class="bg-white shadow-md w-72 absolute -right-15 h-96 rounded-md border border-gray-300 overflow-hidden flex flex-col">
+
+                                  <!-- notification header -->
+                                 <div class="shadow-md border border-gray-100 px-4 py-2 flex items-center justify-between mt-1 mx-1">
+                                    Notification
+                                  <button class="rounded-full hover:bg-gray-100 p1">
+                                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM12.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM18.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                                  </svg>
+                                  </button>
+                                 </div>         
+                                  <!--END notification header -->
+
+                                <!-- Panel Body -->
+                                 <!-- <div class="">
+                                  <div class="bg-blue-400 text-xs font-medium rounded-full h-4 w-7 absolute top-13 text-blue-100 px-1 mx-1">
+                                    All
+                                  </div>
+                                  <div class="bg-blue-400 text-xs font-medium rounded-full h-4 w-15 absolute top-13 right-45 text-blue-100 px-2 mx-1">
+                                    Unread
+                                  </div>
+                                 </div> -->
+                                <!-- Panel Body -->
+
+                                <!-- Notification Message -->
+                                 <div class="overflow-y-auto divide-y divide-gray-200">
+                                  <!-- message 1 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672683148_2578340759234808_3343682170439055010_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeHhYW6lNIBg9v2cJGyAuDvLJcWExGZiGvUlxYTEZmIa9bArMws9_pUw2yRtm1iCLUvWjza86zNZJIW4BcwOJxUG&_nc_ohc=QuP4KkSWy4IQ7kNvwEltkIz&_nc_oc=Adok-vCM-KKlBxz3oXCBsADfQxPMwSml4aePkrX3PHxgXuhVScHxVvidLBWW5NqLcr1a6iVZ0rj5_0UqKPWBLqsS&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=RlWCDZ9xJeKmU9yDT3OlXA&_nc_ss=7a3a8&oh=00_Af001PaOMa7ZAwNlW7hyR3aqQrtsF9HYI6pIXh4pqojD8w&oe=69E75B64" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 1 -->
+                                 <!-- message 2 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 2 -->
+                                 <!-- message 3 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 3 -->
+                                 <!-- message 4 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 4 -->
+                                 <!-- message 5 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672683148_2578340759234808_3343682170439055010_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeHhYW6lNIBg9v2cJGyAuDvLJcWExGZiGvUlxYTEZmIa9bArMws9_pUw2yRtm1iCLUvWjza86zNZJIW4BcwOJxUG&_nc_ohc=QuP4KkSWy4IQ7kNvwEltkIz&_nc_oc=Adok-vCM-KKlBxz3oXCBsADfQxPMwSml4aePkrX3PHxgXuhVScHxVvidLBWW5NqLcr1a6iVZ0rj5_0UqKPWBLqsS&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=RlWCDZ9xJeKmU9yDT3OlXA&_nc_ss=7a3a8&oh=00_Af001PaOMa7ZAwNlW7hyR3aqQrtsF9HYI6pIXh4pqojD8w&oe=69E75B64" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 5 -->
+                                 <!-- message 6 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672683148_2578340759234808_3343682170439055010_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeHhYW6lNIBg9v2cJGyAuDvLJcWExGZiGvUlxYTEZmIa9bArMws9_pUw2yRtm1iCLUvWjza86zNZJIW4BcwOJxUG&_nc_ohc=QuP4KkSWy4IQ7kNvwEltkIz&_nc_oc=Adok-vCM-KKlBxz3oXCBsADfQxPMwSml4aePkrX3PHxgXuhVScHxVvidLBWW5NqLcr1a6iVZ0rj5_0UqKPWBLqsS&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=RlWCDZ9xJeKmU9yDT3OlXA&_nc_ss=7a3a8&oh=00_Af001PaOMa7ZAwNlW7hyR3aqQrtsF9HYI6pIXh4pqojD8w&oe=69E75B64" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 6 -->
+                                 <!-- message 7 -->
+                                 <div>
+                                  <button class="flex items-center mt-2 justify-between mx-0.5 px-2 cursor-pointer hover:bg-gray-200 rounded-lg"> 
+                                  
+                                  <!-- Profile Picture -->
+                                  <div class="shrink-0">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672683148_2578340759234808_3343682170439055010_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeHhYW6lNIBg9v2cJGyAuDvLJcWExGZiGvUlxYTEZmIa9bArMws9_pUw2yRtm1iCLUvWjza86zNZJIW4BcwOJxUG&_nc_ohc=QuP4KkSWy4IQ7kNvwEltkIz&_nc_oc=Adok-vCM-KKlBxz3oXCBsADfQxPMwSml4aePkrX3PHxgXuhVScHxVvidLBWW5NqLcr1a6iVZ0rj5_0UqKPWBLqsS&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=RlWCDZ9xJeKmU9yDT3OlXA&_nc_ss=7a3a8&oh=00_Af001PaOMa7ZAwNlW7hyR3aqQrtsF9HYI6pIXh4pqojD8w&oe=69E75B64" 
+                                          alt="" class="size-10 rounded-full border-gray-400">
+                                  </div>
+                                  <!-- Profile Picture -->
+
+                                  <!-- Messages -->
+                                  <div class="px-3 text-xs text-gray-700">
+                                    Hatters dn kang literasi Bkl bilang "belum dpt anime tahun 2022 krna bla bla bla
+                                  </div>
+                                  <!-- Messages -->
+
+                                  <!-- Indicator -->
+                                  <div>
+                                    <div class="rounded-full size-3 bg-blue-600">
+                                    </div>
+                                  </div>
+                                  <!-- Indicator -->
+
+                                <!-- END Notification Message -->
+
+                                </button>
+                                 </div>
+                                 <!-- end message 7 -->
+                                 
+                                 </div>
+                                
+
+                                <!-- END Notification Panel -->
+                       </div>
+                       <!-- notification button -->
+
+                        <!-- Profile Picture -->
+                        <button class="bg-gray-200 rounded-full p-2 relative">
+                          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                          </svg>
+                        </button>
+                        <!-- Profile Picture -->
+
+                  </div>
+                  <!-- end kotak right navigation -->
+            </div>
+        </header>
+<!-- End header -->
+<!-- chatbox -->
+        <div class="bg-white shadow-md rounded-md fixed bottom-0 left-0 h-96 w-80 flex flex-col mx-2 overflow-hidden gap-4">
+                      <!-- notification header -->
+                            <div class="shadow-md border border-gray-100 px-4 py-2 flex items-center justify-between mt-1 mx-0 relative ">
+                              Chat with Nogi
+                            <button class="bg-gray-100 rounded-full hover:bg-gray-200 absolute right-1 shadow-md">
+                              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 ">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                              </svg>
+                              </button>
+                            <button class="bg-gray-100  rounded-full hover:bg-gray-200 absolute right-10 shadow-md">
+                              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                              </svg>
+                              </button>
+                            </div>
+
+                            <div class="overflow-y-auto">
+                          <div class="gap-4 py-2 px-2">
+                                 <!-- chat1 -->
+                            <div class="flex items-center gap-4 flex-row-reverse my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-blue-600 text-blue-50 rounded-xl px-2 py-2">
+                                HI APA KHABAR
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat1 -->
+                            <!-- chat2 -->
+                            <div class="flex items-center gap-4 flex-row-reverse my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-blue-600 text-blue-50 rounded-xl px-2 py-2">
+                                AWAK NAK APE 
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat2 -->
+
+                            <!-- chat3 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                AWAK NAK APE 
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat3 -->
+                            <!-- chat4 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                Assalamualaikum
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat4 -->
+                            <!-- chat5 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                Assalamualaikum
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat5 -->
+                            <!-- chat6 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                Assalamualaikum
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat6 -->
+                          </div>
+                          </div>
+
+                           <!-- input -->
+                            <div class="flex items-center px-4 py-2 gap-2">
+                              <input type="text" id="" class="bg-gray-100 border border-gray-500 rounded-lg py-2 px-30 w-full text-gray-600">
+                              <!-- icon -->
+                              <div>
+                              <button id="" class="rounded-md p-2  bg-gray-100 cursor-pointer hover:bg-gray-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+                                </svg>
+                              </button>
+                              </div>
+                              <!-- End Icon -->
+                            </div>
+                           <!-- ENDinput -->
+                    <!--END notification header -->
+        </div>
+<!-- ENDchatbox -->
+<!-- chatbox2 -->
+        <div class="bg-white shadow-md rounded-md fixed bottom-0 left-90 h-96 w-80 flex flex-col mx-2 overflow-hidden gap-4">
+                      <!-- notification header -->
+                            <div class="shadow-md border border-gray-100 px-4 py-2 flex items-center justify-between mt-1 mx-1">
+                              Chat with Kaori
+                            <button class="rounded-full bg-gray-100 hover:bg-gray-200 shadow-md">
+                              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                              </svg>
+                              </button>
+                            </div>         
+                            <div class="overflow-y-auto">
+
+                          <div class="gap-4 py-2 px-2">
+                                 <!-- chat1 -->
+                            <div class="flex items-center gap-4 flex-row-reverse my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-blue-600 text-blue-50 rounded-xl px-2 py-2">
+                                HI APA KHABAR
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat1 -->
+                            <!-- chat2 -->
+                            <div class="flex items-center gap-4 flex-row-reverse my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-2.fna.fbcdn.net/v/t39.30808-6/672681959_919323724541160_2522719570179090969_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHkJpTaNL19YwWpVCKVBvSglW5R6VgfCJuVblHpWB8Im5CVkensL6t9oZO6XjrNSwkl1ny18fUkqC8En7sRToGb&_nc_ohc=vOJWtHP8FhEQ7kNvwHy5u5m&_nc_oc=AdrBNuXLCTyFmImaSauH4RL-qVqDPGdC4IwvKxo2eefnTrb-gQVMcm95WmhUbGTX8dWclBVBIJtNSz6MgpzyRjRo&_nc_zt=23&_nc_ht=scontent.fkul8-2.fna&_nc_gid=HXcZaOeCVOEKHJPGcgYkZw&_nc_ss=7a3a8&oh=00_Af1m8ycuEwP-hdl_OJ1gLEJNn2lBRnMgKKRi0UQeLKArSA&oe=69E7877A"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-blue-600 text-blue-50 rounded-xl px-2 py-2">
+                                AWAK NAK APE 
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat2 -->
+
+                            <!-- chat3 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                AWAK NAK APE 
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat3 -->
+                            <!-- chat4 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                Assalamualaikum
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat4 -->
+                            <!-- chat5 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                Assalamualaikum
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat5 -->
+                            <!-- chat6 --> 
+                            <div class="flex items-center gap-4 my-2">
+
+                                <!-- profile image -->
+                                 <div class="size-10 rounded-full">
+                                    <img src="https://scontent.fkul8-3.fna.fbcdn.net/v/t39.30808-6/671963895_1993971688210219_7102931390260758720_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=e06c5d&_nc_eui2=AeE0asETHa3Mxq8DALyVL0iNMye97017RjkzJ73vTXtGOcuc_zPV-SMFyfH6Qb8NATd6UO_RNYx6holQ3M4o27uu&_nc_ohc=UsWKsK2NU5YQ7kNvwHtFEFN&_nc_oc=AdqeQhlQUCVMZ2v3JPbRbkcKjrBy3Lr9QVXCqm66Px2I8mSm8J_qEL3dT391YslZcZzFC00Hf3Jzni-WkYjjJ7YD&_nc_zt=23&_nc_ht=scontent.fkul8-3.fna&_nc_gid=fZsfjNukx2v_DJ_3m5ryCA&_nc_ss=7a3a8&oh=00_Af3BosxrmmyMTNG0oxMzZ7GIc3W1oUZ-oe2PHMf1YmYGRA&oe=69E78CE9"
+                                     alt="" class="rounded-full size-10">
+                                 </div>
+                                <!-- endprofile image -->
+
+                                 <!-- message -->
+                              <div class="bg-gray-300 text-gray-900 rounded-xl px-2 py-2">
+                                Assalamualaikum
+                              </div>
+                                 <!-- END message -->
+
+                            </div>
+                            <!-- endchat6 -->
+                          </div>
+                          </div>
+
+                           <!-- input -->
+                            <div class="flex items-center px-4 py-2 gap-2">
+                              <div>
+                                  <input type="text" id="" class="bg-gray-100 border border-gray-500 rounded-lg py-2 px-30 w-full text-gray-900">
+                              </div>         
+                              <!-- icon -->
+                              <div>
+                              <button class="rounded-md p-2  bg-gray-100 cursor-pointer hover:bg-gray-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+                                </svg>
+                              </button>
+                              </div>
+                              <!-- End Icon -->
+                            </div>
+                           <!-- ENDinput -->
+                    <!--END notification header -->
+
+        </div>
+<!-- ENDchatbox2 -->
+    </div>
+  </body>
+</html>
